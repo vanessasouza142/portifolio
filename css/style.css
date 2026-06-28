@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ESTILO GERAL */
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #F7F9F8;
+    color: #2F3A38;
+    line-height: 1.7;
+}
+
+/* MENU */
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #0B6E4F;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .15);
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 25px;
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.menu a:hover {
+    color: #A8E6CF;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 120px 20px 60px;
+
+    background: linear-gradient(135deg, #0B6E4F, #2A9D6F);
+    color: white;
+}
+
+.hero-text {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    margin-bottom: 10px;
+}
+
+.hero span {
+    color: #A8E6CF;
+}
+
+.hero h2 {
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 35px;
+}
+
+/* BOTÃO */
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background: white;
+    color: #0B6E4F;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    background: #EAF4F1;
+}
+
+/* SEÇÕES */
+
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 90px 25px;
+}
+
+.section h2 {
+    font-size: 2rem;
+    color: #0B6E4F;
+    margin-bottom: 25px;
+}
+
+.section h3 {
+    color: #2A9D6F;
+    margin-bottom: 15px;
+}
+
+.section p {
+    margin-bottom: 18px;
+}
+
+/* LISTAS */
+
+.lista {
+    padding-left: 22px;
+    margin-bottom: 40px;
+}
+
+.lista li {
+    margin-bottom: 10px;
+}
+
+/* CARDS */
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.card li {
+    margin-bottom: 8px;
+}
+
+/* HABILIDADES */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.skills span {
+    background: #2A9D6F;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: .95rem;
+}
+
+/* PORTFÓLIO */
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.portfolio-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-card h3 {
+    color: #0B6E4F;
+    margin-bottom: 15px;
+}
+
+.portfolio-card p {
+    margin-bottom: 25px;
+}
+
+.portfolio-card a {
+    text-decoration: none;
+    color: white;
+    background: #0B6E4F;
+    padding: 12px 18px;
+    border-radius: 8px;
+    display: inline-block;
+    transition: .3s;
+}
+
+.portfolio-card a:hover {
+    background: #2A9D6F;
+}
+
+/* CONTATO */
+
+.informacoes {
+    margin-bottom: 35px;
+}
+
+.informacoes p {
+    margin-bottom: 10px;
+}
+
+/* FORMULÁRIO */
+
+form {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+form label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #D9E3DF;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #2A9D6F;
+}
+
+form button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #0B6E4F;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: .3s;
+}
+
+form button:hover {
+    background: #2A9D6F;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #0B6E4F;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+}
+
+/* 
+   RESPONSIVIDADE
+ */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero h2 {
+        font-size: 1.2rem;
+    }
+
+    .section {
+        padding: 70px 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding-top: 170px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    form {
+        padding: 25px;
+    }
+
+}

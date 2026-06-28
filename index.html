@@ -1,11 +1,242 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanessa Souza | Portfólio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  
+
+    <!-- MENU DE NAVEGAÇÃO -->
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Vanessa Souza</h2>
+
+            <ul class="menu">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Olá, eu sou <span>Vanessa Souza</span></h1>
+            <h2>Desenvolvedora Full Stack</h2>
+            <p>
+                Desenvolvedora especializada em Ruby on Rails, apaixonada por
+                tecnologia, resolução de problemas e aprendizado contínuo.
+                Busco desenvolver aplicações eficientes, seguras e de qualidade.
+            </p>
+
+            <a href="#contato" class="btn">Entre em contato</a>
+        </div>
+
+    </section>
+
+    <!-- SOBRE MIM -->
+
+    <section id="sobre" class="section">
+        <h2>Sobre Mim</h2>
+
+        <p>
+            Meu nome é <strong>Vanessa Souza</strong>, sou desenvolvedora Full
+            Stack com foco em desenvolvimento Back-end utilizando Ruby on Rails.
+            Tenho experiência no desenvolvimento de APIs RESTful, aplicações
+            financeiras, testes automatizados e arquitetura de software.
+        </p>
+
+        <p>
+            Sou uma profissional organizada, comprometida e curiosa, sempre em
+            busca de novos conhecimentos para evoluir tecnicamente e entregar
+            soluções de qualidade.
+        </p>
+
+        <h3>Hobbies</h3>
+
+        <ul class="lista">
+            <li>💻 Estudar novas tecnologias</li>
+            <li>📚 Leitura</li>
+            <li>🎬 Filmes e séries</li>
+            <li>✈️ Viajar</li>
+            <li>🐶 Passar tempo com meus pets</li>
+        </ul>
+    </section>
+
+    <!-- FORMAÇÃO -->
+
+    <section id="formacao" class="section">
+
+        <h2>Formação Acadêmica</h2>
+
+        <div class="card">
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <p>Uninter</p>
+            <p>2025 - 2027</p>
+        </div>
+
+        <div class="card">
+            <h3>Bacharelado em Engenharia Civil</h3>
+            <p>Universidade de Pernambuco (UPE)</p>
+            <p>2010 - 2017</p>
+        </div>
+
+        <div class="card">
+            <h3>Graduação Sanduíche</h3>
+            <p>California State University Long Beach</p>
+            <p>Los Angeles - EUA</p>
+            <p>2013 - 2014</p>
+        </div>
+
+        <h2>Experiência Profissional</h2>
+
+        <div class="card">
+            <h3>Dimensa Tecnologia</h3>
+            <p><strong>Desenvolvedora Back-end Ruby on Rails</strong></p>
+            <p>Fevereiro/2025 - Atual</p>
+            <ul>
+                <li>Desenvolvimento de APIs RESTful para aplicações bancárias.</li>
+                <li>Correção de bugs em produção (Hotfix).</li>
+                <li>Implementação de jobs com Sidekiq.</li>
+                <li>Automação de processos utilizando Scheduler e Cron Jobs.</li>
+                <li>Testes automatizados com RSpec.</li>
+                <li>Monitoramento e implantação de aplicações.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Softex Pernambuco</h3>
+            <p><strong>Desenvolvedora Web Full Stack</strong></p>
+            <p>Abril/2023 - Janeiro/2025</p>
+            <ul>
+                <li>Desenvolvimento de aplicações Ruby on Rails.</li>
+                <li>Banco de dados PostgreSQL.</li>
+                <li>Desenvolvimento de APIs REST.</li>
+                <li>Docker.</li>
+                <li>Vue.js.</li>
+                <li>GitLab.</li>
+                <li>Metodologias Ágeis.</li>
+            </ul>
+        </div>
+
+        <h2>Habilidades Técnicas</h2>
+
+        <div class="skills">
+            <span>Ruby on Rails</span>
+            <span>Ruby</span>
+            <span>APIs REST</span>
+            <span>PostgreSQL</span>
+            <span>MongoDB</span>
+            <span>Redis</span>
+            <span>Docker</span>
+            <span>Sidekiq</span>
+            <span>Git</span>
+            <span>RSpec</span>
+            <span>TDD</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Vue.js</span>
+        </div>
+
+        <h2>Cursos</h2>
+
+        <ul class="lista">
+            <li>Rails Além do Básico — Jackson Pires (2025)</li>
+            <li>Bootcamp Desenvolvedor Web FullStack Júnior — +praTI (2024)</li>
+            <li>Treinamento Rails com TDD — Campus Code (2024)</li>
+            <li>Automação de Testes com Capybara, Cucumber, SitePrism e Ruby — Udemy (2024)</li>
+        </ul>
+
+        <h2>Idiomas</h2>
+
+        <ul class="lista">
+            <li>Português — Nativo</li>
+            <li>Inglês — Avançado (TOEFL B2)</li>
+        </ul>
+
+    </section>
+
+    <!-- PORTFÓLIO -->
+
+    <section id="portfolio" class="section">
+        <h2>Portfólio</h2>
+
+        <p>Alguns projetos desenvolvidos durante minha trajetória acadêmica e profissional.</p>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-card">
+                <h3>GitHub</h3>
+                <p>Repositórios contendo projetos em Ruby on Rails, JavaScript, HTML e CSS.</p>
+                <a href="https://github.com/vanessasouza142" target="_blank">Acessar GitHub</a>
+            </div>
+
+            <div class="portfolio-card">
+                <h3>LinkedIn</h3>
+                <p>Perfil profissional com experiências, cursos e tecnologias utilizadas.</p>
+                <a href="https://linkedin.com/in/vanessabarbosadesouza" target="_blank">Acessar LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+
+    <section id="contato" class="section">
+
+        <h2>Contato</h2>
+
+        <p>
+            Ficarei feliz em conversar sobre oportunidades, projetos ou trocar
+            experiências.
+        </p>
+
+        <div class="informacoes">
+            <p><strong>📍 Cidade:</strong> Recife - PE</p>
+            <p><strong>📧 Email:</strong> vanessa.kbs16@gmail.com</p>
+        </div>
+
+        <!--O envio do formulário será apenas simulado utilizando JavaScript.-->
+
+        <form id="contactForm">
+            <label for="nome">Nome</label>
+            <input
+                type="text"
+                id="nome"
+                placeholder="Digite seu nome">
+
+            <label for="email">E-mail</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Digite seu e-mail">
+
+            <label for="mensagem">Mensagem</label>
+            <textarea
+                id="mensagem"
+                rows="6"
+                placeholder="Digite sua mensagem"></textarea>
+
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+
+    </section>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+        <p>© 2026 Vanessa Souza • Desenvolvido utilizando HTML5, CSS3 e JavaScript.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
 </body>
 </html>
