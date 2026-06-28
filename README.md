@@ -22,4 +22,4 @@ Este projeto consiste no desenvolvimento de um portfólio pessoal online, criado
 
 ## Publicação
 
-O projeto está hospedado utilizando GitHub Pages. Acesse:
+O projeto está hospedado utilizando GitHub Pages. Acesse: https://vanessasouza142.github.io/portfolio/
