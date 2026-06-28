@@ -2,7 +2,7 @@
 
 ## Sobre o projeto
 
-Este projeto consiste no desenvolvimento de um portfólio pessoal online, criado como atividade acadêmica para aplicar conceitos de desenvolvimento web utilizando HTML5, CSS3 e JavaScript puro.
+Este projeto consiste no desenvolvimento de um portfólio pessoal online, criado como atividade acadêmica da matéria Fundamentos da Programação Web para aplicar conceitos de desenvolvimento web utilizando HTML5, CSS3 e JavaScript puro.
 
 ## Tecnologias utilizadas
 
